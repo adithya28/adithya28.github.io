@@ -91,11 +91,12 @@
       top: 12px;
     }
 
-    .site-header {
-      border-top: 3px solid var(--straw);
-      border-bottom: 1px solid var(--line);
-    }
-
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+}
     .nav {
       display: flex;
       align-items: center;
